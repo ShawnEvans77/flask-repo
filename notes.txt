@@ -1,0 +1,7 @@
+included in a flask is a library called jinja.
+
+jinja is the library that knows how to interpolate variables inside
+of curly braces.
+
+the folks who implemented flask decided its better not to spend time
+reinventing the wheel.
